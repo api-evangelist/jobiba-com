@@ -1,4 +1,4 @@
-# Jobiba Hiring: Post Jobs, Screen Applicants & Source Talent
+# Jobiba
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Jobiba Hiring: Post Jobs, Screen Applicants & Source Talent is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://jobiba.com/
+Jobiba is a global job marketplace founded in 2016 that enables users to search for jobs worldwide, compare salaries, research companies, build resumes, and hire talent. The platform aggregates listings from employer career sites and offers tools for remote, fresher, internship, and full‑time roles, supporting various work modes and pay transparency.
+
+**Areas:** Company · Jobs · Hiring · Marketplace · Career
+
+## Jobiba on APIs.io
+
+Everything profiled for Jobiba is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/jobiba-com/](https://apis.io/providers/jobiba-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Jobiba AI API](https://apis.io/apis/jobiba-com/jobiba-com-ai-api/) — AI-powered search
+- [Jobiba Feeds API](https://apis.io/apis/jobiba-com/jobiba-com-feeds-api/) — Syndication feeds
+- [Jobiba Jobs API](https://apis.io/apis/jobiba-com/jobiba-com-jobs-api/) — Job listings
+- [Jobiba MCP API](https://apis.io/apis/jobiba-com/jobiba-com-mcp-api/) — Model Context Protocol
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Jobiba Agentic Access](https://apis.io/agentic-access/jobiba-com/jobiba-com-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [JobDetail](https://apis.io/schemas/jobiba-com/jobiba-com-job-detail/)
+- [JobSummary](https://apis.io/schemas/jobiba-com/jobiba-com-job-summary/)
+- [ParsedQuery](https://apis.io/schemas/jobiba-com/jobiba-com-parsed-query/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Jobiba Com Context](https://apis.io/jsonld/jobiba-com/jobiba-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Jobiba API Rules](https://apis.io/rules/jobiba-com/jobiba-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Jobiba Domain Security](https://apis.io/security/jobiba-com/jobiba-com-domain-security/)
+- [Jobiba Vulnerability Disclosure](https://apis.io/security/jobiba-com/jobiba-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://jobiba.com/)
+- [Security](https://jobiba.com/security)
+- [GitHub](https://github.com/jobiba)
+
+## API Evangelist rating
+
+**Kin Score 35.3** — thin · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 80.4 |
+| Contract quality | 59.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 50.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/jobiba-com/](https://apis.io/providers/jobiba-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Jobiba: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/jobiba-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
